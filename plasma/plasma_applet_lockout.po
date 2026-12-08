@@ -1,0 +1,67 @@
+# SPDX-FileCopyrightText: 2026 sopanha.lay <laysopanha28@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_lockout\n"
+"Language: km\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"Last-Translator: sopanha.lay <laysopanha28@gmail.com>\n"
+"PO-Revision-Date: 2026-12-08 14:02+0700\n"
+"Language-Team: Khmer <kde-i18n-doc@kde.org>\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+# Broad or common; not specific.
+# ទូទៅ ឬមិនជាក់លាក់។
+
+msgid "General"
+msgstr "ទូទៅ"
+
+msgid "Unavailable"
+msgstr "មិនអាចប្រើបាន"
+
+# Secure the current session from unauthorized access.
+# ការពារ Session បច្ចុប្បន្នពីការចូលប្រើដោយគ្មានការអនុញ្ញាត។
+
+msgid "Lock"
+msgstr "ចាក់សោ"
+
+# Lock the screen and require authentication to unlock.
+# ចាក់សោអេក្រង់ និងតម្រូវឱ្យផ្ទៀងផ្ទាត់ដើម្បីដោះសោ។
+
+msgid "Lock the screen"
+msgstr "ចាក់សោអេក្រង់"
+
+# Change to another user account.
+# ប្ដូរទៅគណនីអ្នកប្រើប្រាស់ផ្សេង។
+
+msgid "Switch user…"
+msgstr "ប្តូរអ្នកប្រើប្រាស់..."
+
+# Turn off the computer completely.
+# បិទកុំព្យូទ័រទាំងស្រុង  ឬទាំងអស់។
+
+msgid "Shut down"
+msgstr "បិទកុំព្យូទ័រ"
+
+# Turn off and start the computer again.
+# បិទ និងបើកកុំព្យូទ័រឡើងវិញ។
+
+msgid "Restart"
+msgstr "ចាប់ផ្ដើមឡើងវិញ"
+
+# End the current user session.
+# បញ្ចប់ Session របស់អ្នកប្រើប្រាស់បច្ចុប្បន្ន។
+
+msgid "Log out"
+msgstr "ចេញពីប្រព័ន្ធ"
+
+msgid "Sleep"
+msgstr "ដេក"
+
+# Save the current session to disk and power off.
+# រក្សាទុកស្ថានភាពការងារទៅក្នុង Disk រួចបិទកុំព្យូទ័រ។
+
+msgid "Hibernate"
+msgstr "បិទបណ្តោះអាសន្ន"
