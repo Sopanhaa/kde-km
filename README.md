@@ -2,10 +2,9 @@
 
 A community project dedicated to translating KDE Plasma and applications into the Khmer language.
 
-## **Tools**
-
-- KDE Lokalize
-- GNU gettext
+## Tools
+- [KDE Lokalize](https://apps.kde.org/lokalize/)
+- [GNU gettext](https://www.gnu.org/software/gettext/)
 
 ## **KDE Resources**
 
@@ -16,3 +15,4 @@ A community project dedicated to translating KDE Plasma and applications into th
 ## **Maintainer**
 
 [Sopanhaa Lay](https://github.com/Sopanhaa?utm_source=chatgpt.com)
+
