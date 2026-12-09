@@ -8,7 +8,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "Last-Translator: sopanha.lay <laysopanha28@gmail.com>\n"
-"PO-Revision-Date: 2026-12-08 14:02+0700\n"
+"PO-Revision-Date: 2026-12-08 16:33+0700\n"
 "Language-Team: Khmer <kde-i18n-doc@kde.org>\n"
 "X-Generator: Lokalize 26.08.3\n"
 
@@ -56,6 +56,9 @@ msgstr "ចាប់ផ្ដើមឡើងវិញ"
 
 msgid "Log out"
 msgstr "ចេញពីប្រព័ន្ធ"
+
+# Put the computer into a low-power state.
+# ដាក់កុំព្យូទ័រចូលស្ថានភាពប្រើថាមពលតិច។
 
 msgid "Sleep"
 msgstr "ដេក"
