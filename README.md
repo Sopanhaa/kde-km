@@ -1,4 +1,4 @@
-# **KDE Khmer Localization **
+# KDE Khmer Localization
 
 A community project dedicated to translating KDE Plasma and applications into the Khmer language.
 
